@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  frontend:
+    build: .
+    container_name: my-project-frontend
+    ports:
+      - "5173:80"
